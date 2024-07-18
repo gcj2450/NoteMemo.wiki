@@ -13,5 +13,18 @@ Unity Particle-Playground插件 3.1版本
 [Particle-Playground](https://github.com/gcj2450/Particle-Playground)
 ![image](https://github.com/user-attachments/assets/cd0978cf-ee19-4b92-b3dc-89985d91633b)
 
+数字人
+https://github.com/gcj2450/DigiHuman
+
+![image](https://github.com/user-attachments/assets/5be6015e-c361-4f4f-9fef-ec792a6387e9)
+
+js版本GaussianSplatting,能够H5下显示GaussianSplatting模型
+
+https://github.com/gcj2450/GaussianSplats3D
+
+Far Cry 5 like GPU Terrain renderer, using unity urp,GPU生成的，能够支持VIZ和相机角度
+https://github.com/gcj2450/unityGPUTerrainVT/tree/main
+![image](https://github.com/user-attachments/assets/b96eb979-ad46-444e-bc9a-5b8cb42328a6)
+
 
 
