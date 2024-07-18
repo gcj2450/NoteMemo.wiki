@@ -26,5 +26,15 @@ Far Cry 5 like GPU Terrain renderer, using unity urp,GPU生成的，能够支持
 https://github.com/gcj2450/unityGPUTerrainVT/tree/main
 ![image](https://github.com/user-attachments/assets/b96eb979-ad46-444e-bc9a-5b8cb42328a6)
 
+GPU图片压缩算法
+https://github.com/gcj2450/UnityGPUTexCompression
+![image](https://github.com/user-attachments/assets/7255e57e-cf8e-4f5b-bc63-f0473324b5f7)
+
+Unity GPU地形及草地生成
+https://github.com/gcj2450/Unity-GPU-Vegetation-Instancer-HDRP_URP
+![image](https://github.com/user-attachments/assets/446240a1-bafd-444a-acd4-8cedad7892ca)
+
+
+
 
 
