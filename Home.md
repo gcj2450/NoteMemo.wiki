@@ -34,6 +34,15 @@ Unity GPU地形及草地生成
 https://github.com/gcj2450/Unity-GPU-Vegetation-Instancer-HDRP_URP
 ![image](https://github.com/user-attachments/assets/446240a1-bafd-444a-acd4-8cedad7892ca)
 
+带有很多数资场景的仓库
+https://github.com/gcj2450/Fantasy_War
+![1](https://github.com/user-attachments/assets/c0b74db3-4639-4524-9cec-745569820ab3)
+![2](https://github.com/user-attachments/assets/43c3dd57-223c-4779-a0e3-e7a2f652fc8c)
+![3](https://github.com/user-attachments/assets/e284aa4a-6666-479a-a7f9-5aa0509a7565)
+
+
+
+
 
 
 
