@@ -1,3 +1,6 @@
+包含SkinMesh VFX和Mesh VFX的粒子效果组合，有金鱼和荷花飘动粒子效果，有人跳舞，粒子幻化成树木粒子效果等
+ https://github.com/gcj2450/Smrvfx
+
 带有角色动画效果的VFX
 https://github.com/gcj2450/LatentMotion-VFX
 ![image](https://github.com/user-attachments/assets/f2beda71-293c-4998-9bf0-83049d776f55)
