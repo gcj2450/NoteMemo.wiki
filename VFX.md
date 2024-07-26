@@ -1,3 +1,8 @@
+方块VFX SkinMesh
+https://github.com/yasuohasegawa/SimpleVFXSkinnedMeshSample
+![image](https://github.com/user-attachments/assets/ca6366ab-2685-40e0-8ce7-91791a59e000)
+
+
 包含SkinMesh VFX和Mesh VFX的粒子效果组合，有金鱼和荷花飘动粒子效果，有人跳舞，粒子幻化成树木粒子效果等
  https://github.com/gcj2450/Smrvfx
 
