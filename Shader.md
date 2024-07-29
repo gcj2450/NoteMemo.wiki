@@ -1,4 +1,9 @@
-使用GPU生成地图场景
+使用GPU生成体积雾
+https://github.com/yasuohasegawa/UnityFakeVolumetricFog
+![image](https://github.com/user-attachments/assets/980c46e6-1459-4df4-aef7-6182098440aa)
+
+
+使用GPU生成地图场景,带GPU生成云彩的代码
 https://github.com/yasuohasegawa/UnityComputeProceduralMap
 ![image](https://github.com/user-attachments/assets/f7da2be9-113b-41cf-afcc-d1ed2ed4d76e)
 
