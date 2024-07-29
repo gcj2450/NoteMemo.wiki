@@ -1,3 +1,8 @@
+使用GPU生成地图场景
+https://github.com/yasuohasegawa/UnityComputeProceduralMap
+![image](https://github.com/user-attachments/assets/f7da2be9-113b-41cf-afcc-d1ed2ed4d76e)
+
+
 使用一个GameObject和一个Mesh创建出5000个会动的面片
 https://github.com/yasuohasegawa/UnitySknningMeshWithInstancingDemo
 ![image](https://github.com/user-attachments/assets/8453dbd1-e647-408c-9ff9-4c0e5682d09c)
