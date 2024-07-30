@@ -1,3 +1,8 @@
+使用ComputeShader根据贝塞尔曲线，生成Mesh
+https://github.com/gcj2450/Compute-Shaders-Procedural-Meshes
+![image](https://github.com/user-attachments/assets/d18df4d8-5e34-425e-b64d-cf495fd84976)
+
+
 AR-Digital-Twin
 带有[HybridIK](https://github.com/gcj2450/AR-Digital-Twin/tree/main/TestAR/Assets/HybridIK)插件的机器人项目
 ![image](https://github.com/user-attachments/assets/8b2f10f2-552e-4991-9446-e1fb5c560ca3)
