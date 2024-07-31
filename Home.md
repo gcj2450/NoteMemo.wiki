@@ -1,3 +1,7 @@
+集成了HybridCLR,Addressables,和ProtoBuffer的开发模板项目
+ https://github.com/sunny2019/SFramework
+
+
 使用ComputeShader根据贝塞尔曲线，生成Mesh
 https://github.com/gcj2450/Compute-Shaders-Procedural-Meshes
 ![image](https://github.com/user-attachments/assets/d18df4d8-5e34-425e-b64d-cf495fd84976)
