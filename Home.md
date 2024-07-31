@@ -1,6 +1,9 @@
 集成了HybridCLR,Addressables,和ProtoBuffer的开发模板项目
 https://github.com/gcj2450/SFramework
 
+unity 斯诺克游戏
+https://github.com/halabyanan/Snooker-3D
+
 
 使用ComputeShader根据贝塞尔曲线，生成Mesh
 https://github.com/gcj2450/Compute-Shaders-Procedural-Meshes
