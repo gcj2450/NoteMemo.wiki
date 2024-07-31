@@ -1,5 +1,5 @@
 集成了HybridCLR,Addressables,和ProtoBuffer的开发模板项目
- https://github.com/sunny2019/SFramework
+https://github.com/gcj2450/SFramework
 
 
 使用ComputeShader根据贝塞尔曲线，生成Mesh
